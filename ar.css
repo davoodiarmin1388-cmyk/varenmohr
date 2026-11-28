@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #090d0a;
+    --card: #151c17;
+    --text: #ffffff;
+    --muted: #a5afa7;
+    --green: #a8e65c;
+    --border: #29342b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Vazirmatn', sans-serif;
+    transition: .3s;
+}
+
+body.light {
+    --bg: #f4f7f2;
+    --card: #ffffff;
+    --text: #151b16;
+    --muted: #68746a;
+    --green: #548d20;
+    --border: #dce5d9;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 100;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    direction: ltr;
+}
+
+.logo span,
+footer span {
+    color: var(--green);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#themeBtn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.cart-btn {
+    border: 1px solid var(--border);
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+#cartCount {
+    background: var(--green);
+    color: #101510;
+    padding: 2px 7px;
+    border-radius: 20px;
+}
+
+.hero {
+    padding: 90px 10%;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: radial-gradient(circle at 75% 50%, #233b24, transparent 45%);
+}
+
+.tag {
+    color: var(--green);
+    letter-spacing: 3px;
+    font-size: 12px;
+    direction: ltr;
+    display: inline-block;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 450px;
+    line-height: 2.2;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--green);
+    color: #101510;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.hero-image {
+    width: 300px;
+    height: 300px;
+    border: 3px double var(--green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-10deg);
+}
+
+.stamp {
+    text-align: center;
+    color: var(--green);
+}
+
+.stamp span {
+    letter-spacing: 8px;
+}
+
+.stamp h2 {
+    font-size: 45px;
+}
+
+.products {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin: 8px;
+}
+
+.section-title p {
+    color: var(--muted);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 15px;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--green);
+}
+
+.product-image {
+    height: 180px;
+    background: linear-gradient(135deg, #243b29, #111a13);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: 800;
+    direction: ltr;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.product-card strong {
+    display: block;
+    color: var(--green);
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+img{
+    height: 180px;
+ border-radius: 10px;
+ display: flex;
+ align-items: center;
+  justify-content: center;
+  direction: ltr;
+    margin-bottom: 15px;
+
+
+
+
+}

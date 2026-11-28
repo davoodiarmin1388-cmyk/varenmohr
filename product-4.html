@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مهر گرد | وارن</title>
+    <link rel="stylesheet" href="pp.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">VAREN<span>.</span></a>
+    <nav>
+        <a href="index.html">خانه</a>
+        <a href="index.html#products">محصولات</a>
+    </nav>
+    <div class="header-actions">
+        <button id="themeBtn">☀️</button>
+        <a href="cart.html" class="cart-btn">
+            سبد خرید <span id="cartCount">0</span>
+        </a>
+    </div>
+</header>
+
+<main class="page-container">
+    <div class="detail-box">
+        <img src="gerd.jpg">
+
+        <div class="detail-image"></div>
+
+        <div class="detail-info">
+            <h1>مهر گرد</h1>
+
+            <p>
+                با لوگو اختصاصی شما      </p>
+
+            <div class="price"> تومان۹۵۰٬۰۰۰  </div>
+
+            <form class="order-form" id="orderForm">
+
+                <label>نام مشتری</label>
+                <input type="text" id="customer" required>
+
+                <label>متن موردنظر برای مهر</label>
+                <textarea id="description" rows="4"
+                    placeholder="متن یا توضیحات سفارش"></textarea>
+
+                <label>ارسال تصویر یا لوگو</label>
+                <input type="file" id="image"
+                    accept="image/png,image/jpeg,image/webp">
+
+                <label>تعداد</label>
+                <input type="number" id="quantity"
+                    value="1" min="1" max="20">
+
+                <button type="submit">افزودن به سبد خرید</button>
+
+            </form>
+        </div>
+
+    </div>
+</main>
+
+<script src="ar.js"></script>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const image = document.getElementById("image").files[0];
+
+    if (image && image.size > 5 * 1024 * 1024) {
+        alert("حجم تصویر نباید بیشتر از ۵ مگابایت باشد.");
+        return;
+    }
+
+    addToCart(
+        1,
+        "مهر گرد",
+        950000,
+        {
+            customer: document.getElementById("customer").value,
+            description: document.getElementById("description").value,
+            quantity: Number(document.getElementById("quantity").value),
+            image: image ? image.name : ""
+        }
+    );
+
+    window.location.href = "cart.html";
+});
+</script>
+
+</body>
+</html>
